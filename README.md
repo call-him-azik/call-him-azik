@@ -1,25 +1,109 @@
-# 💫 About Me:
-🔭 I’m currently working on Veris (Go / TypeScript / Vue 3 + Tauri / PostgresSQL / Flutter)<br>👯 I’m looking to collaborate on Go, Flutter<br>🤝 I’m looking for help with Full-Stack Web Development<br>🌱 I’m currently learning Go, Dart(+ Flutter, Middle Stage)<br>⚡ Fun fact : This is new profile page with personal projects only and startups
+<!--
+  AZIK · profile README
+  Every image has a -dark and a -light version.
+  GitHub picks the right one from your theme automatically.
+-->
 
+<br>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/a31chok) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/a314ok) 
+<!-- ── HEADER ── -->
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Tauri](https://img.shields.io/badge/tauri-%2324C8DB.svg?style=for-the-badge&logo=tauri&logoColor=%23FFFFFF) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=a314ok&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=a314ok&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=a314ok&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" alt="AZIK — code / music / life. R U sure bout that? :>" width="100%">
+</picture>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=a314ok&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<br>
 
----
-[![](https://visitcount.itsvg.in/api?id=a314ok&icon=0&color=0)](https://visitcount.itsvg.in)
+<!-- ── 01 / WHOAMI ── -->
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/azdrobylko@gmail.com) 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-whoami-dark.svg">
+  <img src="./assets/divider-whoami-light.svg" alt="01 / WHOAMI" width="100%">
+</picture>
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/whoami-dark.svg">
+  <img src="./assets/whoami-light.svg" alt="I'm Azik. Not a commercial dev. Not available as open to work. I build stuff my way, for myself, at my own pace. IT since 2015, music since 2019." width="100%">
+</picture>
+
+<br>
+
+<!-- ── 02 / ON THE MENU ── -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-menu-dark.svg">
+  <img src="./assets/divider-menu-light.svg" alt="02 / ON THE MENU" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/menu-dark.svg">
+  <img src="./assets/menu-light.svg" alt="On the menu: Veris, a platform for streamers (in progress). Godot engine in Rust (vibe-coded). My own DAW with third-party VST2 / VST3 plugins chained any way (cooking)." width="100%">
+</picture>
+
+<br>
+
+<!-- ── 03 / SOUND ── -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-sound-dark.svg">
+  <img src="./assets/divider-sound-light.svg" alt="03 / SOUND" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sound-dark.svg">
+  <img src="./assets/sound-light.svg" alt="Az1k: all kinds of music, with my own vocals and without. FL Studio, AT2020, Ukrainian lyrics, no release dates." width="100%">
+</picture>
+
+<br>
+
+<!-- ── 04 / MANIFESTO ── -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-manifesto-dark.svg">
+  <img src="./assets/divider-manifesto-light.svg" alt="04 / MANIFESTO" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-dark.svg">
+  <img src="./assets/quote-light.svg" alt="“If one of these projects ever drops some cash — cool. If not, I still had a blast writing it.” — azik" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rules-dark.svg">
+  <img src="./assets/rules-light.svg" alt="rules.diff: + I write when I feel like it, not when I have to. + Releases drop when they're ready, no deadlines. + I read issues and PRs, but I promise nothing. − Hiring / outstaff / weekend take-home tests: nope. − “Can you quickly make it like in …”: also nope." width="100%">
+</picture>
+
+<br>
+
+<!-- ── 05 / REACH ME ── -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-reach-dark.svg">
+  <img src="./assets/divider-reach-light.svg" alt="05 / REACH ME" width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://azik.cc"><b>azik.cc</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://instagram.com/call.him.azik"><b>@call.him.azik</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://app.bot-veris.com"><b>veris</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:contact@azik.cc"><b>contact@azik.cc</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:offers@azik.cc"><b>offers@azik.cc</b></a>
+</p>
+
+<p align="center">
+  <sub>Music collabs or a cool project — write me. Job offers — don't :&gt;</sub>
+</p>
+
+<br>
+
+<!-- ── FOOTER ── -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <img src="./assets/footer-light.svg" alt="Just Azik. Making music, coding Veris, living life. Not for hire." width="100%">
+</picture>
